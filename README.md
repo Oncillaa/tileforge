@@ -1,8 +1,9 @@
+![TileForge — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <div align="center">
 
 **[Open the app online →](https://oncillaa.github.io/apps/tileforge/)** · [Downloads](https://github.com/Oncillaa/tileforge/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
-![TileForge — local pixel-art tilemap workbench](docs/cover.svg)
 
 # TileForge
 

@@ -1,8 +1,9 @@
+![TileForge — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <div align="center">
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/tileforge/)** · [Скачать](https://github.com/Oncillaa/tileforge/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
-![TileForge — локальный редактор тайловых карт](docs/cover.svg)
 
 # TileForge
 
