@@ -1,4 +1,4 @@
-![TileForge — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![TileForge · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 <div align="center">
 

@@ -11,11 +11,15 @@ const paths = new Set([
   "src/tiles.js",
   "src/demo.js",
   "src/style.css",
+  "assets/rainline-hero.jpg",
+  "assets/rainline-loop.webp",
   "src/copy.js",
   "docs/mark.svg",
   "examples/breakwater.tileforge.json",
 ]);
 const types = {
+  jpg: "image/jpeg",
+  webp: "image/webp",
   html: "text/html; charset=utf-8",
   js: "text/javascript; charset=utf-8",
   css: "text/css; charset=utf-8",
